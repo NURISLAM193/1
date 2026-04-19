@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Klothink – Elevate Your Style</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        yellow: { brand: '#F5C518', dark: '#D4A800' },
+        dark: '#0D0D0D',
+      },
+      fontFamily: {
+        heading: ['Barlow Condensed','sans-serif'],
+        body: ['DM Sans','sans-serif'],
+      }
+    }
+  }
+}
+</script>
+<style>
+  body { font-family: 'DM Sans', sans-serif; color: #0D0D0D; }
+  h1,h2,h3,h4 { font-family: 'Barlow Condensed', sans-serif; }
+  .nav-link { position:relative; }
+  .nav-link::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:2px; background:#F5C518; transition:.3s; }
+  .nav-link:hover::after { width:100%; }
+  .tab-active { background:#0D0D0D; color:#fff; }
+  .tab-inactive { background:#F5F5F5; color:#0D0D0D; }
+  .faq-open .faq-content { display:block; }
+  .faq-open .faq-icon { transform:rotate(45deg); }
+  .faq-icon { transition:transform .25s; }
+  .card-hover { transition:transform .25s, box-shadow .25s; }
+  .card-hover:hover { transform:translateY(-4px); box-shadow:0 12px 32px rgba(0,0,0,.10); }
+  @keyframes fadeUp { from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)} }
+  .fade-up { animation: fadeUp .6s ease both; }
+</style>
+</head>
+<body class="bg-white">
+
+<!-- TOP ANNOUNCEMENT BAR -->
+<div class="bg-black text-white text-center text-xs py-2 tracking-wide">
+  Subscribe to our Newsletter For Latest Collections &nbsp;↗
+</div>
+
+<!-- NAVIGATION -->
+<nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 xl:px-8 flex items-center h-14">
+    <div class="flex items-center gap-6 flex-1">
+      <a href="index.html" class="nav-link text-sm font-semibold text-black">Home</a>
+      <a href="products.html" class="nav-link text-sm font-medium text-gray-500">Products</a>
+    </div>
+    <a href="index.html" class="flex items-center gap-1">
+      <span class="w-8 h-8 bg-yellow-brand flex items-center justify-center font-heading font-black text-xl leading-none">K</span>
+    </a>
+    <div class="flex items-center gap-5 flex-1 justify-end">
+      <a href="products.html" class="relative">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="absolute -top-1 -right-1 w-4 h-4 bg-yellow-brand rounded-full text-xs flex items-center justify-center font-bold leading-none">3</span>
+      </a>
+      <a href="contact.html" class="bg-black text-white text-xs font-semibold px-4 py-2 rounded-full hover:bg-gray-800 transition">Contact Support</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="max-w-7xl mx-auto px-6 xl:px-8 pt-12 pb-16 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+  <div class="fade-up">
+    <p class="text-xs font-semibold tracking-widest text-gray-400 mb-3">STYLE REDEFINED</p>
+    <h1 class="font-heading font-black text-5xl xl:text-6xl uppercase leading-none mb-5">Elevate Your Style With Klothink</h1>
+    <p class="text-gray-500 text-sm leading-relaxed mb-8 max-w-md">Explore a world of fashion at Klothink, where trends meet affordability. Immerse yourself in the latest styles and seize exclusive promotions.</p>
+    <div class="flex gap-3 mb-10">
+      <a href="products.html" class="bg-yellow-brand font-bold text-sm px-6 py-3 rounded-full hover:bg-yellow-dark transition">🛍 Shop Now</a>
+      <a href="contact.html" class="border border-gray-300 font-semibold text-sm px-6 py-3 rounded-full hover:bg-gray-50 transition">Contact Us</a>
+    </div>
+    <div class="grid grid-cols-2 gap-4">
+      <div class="border border-gray-200 rounded-xl p-4"><p class="font-heading font-black text-2xl">OVER 1000+</p><p class="text-xs text-gray-500 mt-1">Trending Styles</p></div>
+      <div class="border border-gray-200 rounded-xl p-4"><p class="font-heading font-black text-2xl">99%</p><p class="text-xs text-gray-500 mt-1">Customer Satisfaction Rate</p></div>
+      <div class="border border-gray-200 rounded-xl p-4"><p class="font-heading font-black text-2xl">24/7</p><p class="text-xs text-gray-500 mt-1">Shopping Convenience</p></div>
+      <div class="border border-gray-200 rounded-xl p-4"><p class="font-heading font-black text-2xl">30-DAY</p><p class="text-xs text-gray-500 mt-1">Hassle-Free Returns</p></div>
+    </div>
+  </div>
+  <div class="relative bg-gray-50 rounded-3xl p-6 fade-up" style="animation-delay:.2s">
+    <div class="flex items-center justify-between mb-4">
+      <span class="text-xs font-semibold bg-black text-white px-3 py-1 rounded-full">Best Seller</span>
+      <span class="text-xs text-gray-500">Hoodie</span>
+      <div class="flex gap-2">
+        <button class="w-7 h-7 border border-gray-300 rounded-full flex items-center justify-center text-gray-500 hover:bg-black hover:text-white transition text-xs">&larr;</button>
+        <button class="w-7 h-7 bg-black text-white rounded-full flex items-center justify-center text-xs">&rarr;</button>
+      </div>
+    </div>
+    <div class="relative flex justify-center">
+      <div class="absolute left-2 top-8 bg-white shadow text-xs px-2 py-1 rounded-lg font-semibold">Casual Jacket</div>
+      <div class="absolute right-2 bottom-8 bg-white shadow text-xs px-2 py-1 rounded-lg font-semibold">Full Sleeve</div>
+      <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=360&q=80" alt="Yellow Jacket" class="h-72 object-contain rounded-2xl"/>
+    </div>
+    <div class="mt-4 flex items-center gap-4">
+      <div><span class="text-xs text-gray-400">Color</span><div class="flex gap-1 mt-1"><span class="w-4 h-4 rounded-full bg-yellow-400 border-2 border-yellow-600"></span><span class="w-4 h-4 rounded-full bg-blue-500"></span><span class="w-4 h-4 rounded-full bg-gray-800"></span></div></div>
+      <div><span class="text-xs text-gray-400">Sizes</span><div class="flex gap-1 mt-1 text-xs font-semibold"><span class="border px-2 py-0.5 rounded">S</span><span class="border px-2 py-0.5 rounded bg-black text-white">M</span><span class="border px-2 py-0.5 rounded">L</span><span class="border px-2 py-0.5 rounded">XL</span></div></div>
+      <a href="products.html" class="ml-auto text-xs text-gray-500 underline">View Similar →</a>
+    </div>
+  </div>
+</section>
+
+<!-- DISCOVER FASHION -->
+<section class="max-w-7xl mx-auto px-6 xl:px-8 py-16">
+  <div class="flex items-end justify-between mb-2">
+    <div>
+      <p class="text-xs font-semibold tracking-widest text-gray-400">PRODUCTS</p>
+      <h2 class="font-heading font-black text-4xl xl:text-5xl uppercase">Discover Fashion.</h2>
+    </div>
+    <a href="products.html" class="bg-black text-white text-xs font-semibold px-5 py-2.5 rounded-full hover:bg-gray-800 transition hidden sm:flex items-center gap-2">View All Products →</a>
+  </div>
+  <p class="text-gray-500 text-sm max-w-xl mb-8">Dive into a world of fashion innovation at Klothink. Our carefully curated collections bring together the latest trends and timeless classics, ensuring you find the perfect pieces for every occasion.</p>
+
+  <!-- Category Tabs -->
+  <div class="flex items-center gap-6 mb-6 border-b border-gray-200 pb-4">
+    <button class="text-xs font-semibold text-gray-400 hover:text-black transition">ALL</button>
+    <button class="text-xs font-semibold text-black border-b-2 border-black pb-4 -mb-4">MENSWEAR</button>
+    <button class="text-xs font-semibold text-gray-400 hover:text-black transition">WOMENSWEAR</button>
+    <button class="text-xs font-semibold text-gray-400 hover:text-black transition">KIDSWEAR</button>
+    <div class="ml-auto flex gap-2">
+      <button class="tab-active text-xs font-semibold px-4 py-1.5 rounded-full">Casual</button>
+      <button class="tab-inactive text-xs font-semibold px-4 py-1.5 rounded-full">Formal</button>
+      <button class="tab-inactive text-xs font-semibold px-4 py-1.5 rounded-full">Party</button>
+    </div>
+  </div>
+
+  <!-- Products Grid -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+    <div class="card-hover bg-gray-50 rounded-2xl p-4 relative">
+      <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=300&q=80" alt="Classic Denim Jeans" class="w-full h-52 object-cover rounded-xl mb-3"/>
+      <button class="absolute top-6 right-6 bg-yellow-brand w-8 h-8 rounded-full flex items-center justify-center shadow hover:bg-yellow-dark transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      </button>
+      <p class="font-semibold text-sm">Classic Denim Jeans</p>
+      <p class="text-yellow-dark font-bold text-sm mt-1">$43.99</p>
+    </div>
+    <div class="card-hover bg-gray-50 rounded-2xl p-4 relative">
+      <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&q=80" alt="Cozy Comfort Hoodie" class="w-full h-52 object-cover rounded-xl mb-3"/>
+      <button class="absolute top-6 right-6 bg-yellow-brand w-8 h-8 rounded-full flex items-center justify-center shadow hover:bg-yellow-dark transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      </button>
+      <p class="font-semibold text-sm">Cozy Comfort Hoodie</p>
+      <p class="text-yellow-dark font-bold text-sm mt-1">$39.99</p>
+    </div>
+    <div class="card-hover bg-gray-50 rounded-2xl p-4 relative">
+      <img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=300&q=80" alt="Classic Polo Shirt" class="w-full h-52 object-cover rounded-xl mb-3"/>
+      <button class="absolute top-6 right-6 bg-yellow-brand w-8 h-8 rounded-full flex items-center justify-center shadow hover:bg-yellow-dark transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      </button>
+      <p class="font-semibold text-sm">Classic Polo Shirt</p>
+      <p class="text-yellow-dark font-bold text-sm mt-1">$29.99</p>
+    </div>
+    <div class="card-hover bg-gray-50 rounded-2xl p-4 relative">
+      <img src="https://images.unsplash.com/photo-1547795851-1e4c47562696?w=300&q=80" alt="Chino Pants" class="w-full h-52 object-cover rounded-xl mb-3"/>
+      <button class="absolute top-6 right-6 bg-yellow-brand w-8 h-8 rounded-full flex items-center justify-center shadow hover:bg-yellow-dark transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+      </button>
+      <p class="font-semibold text-sm">Chino Pants</p>
+      <p class="text-yellow-dark font-bold text-sm mt-1">$44.99</p>
+    </div>
+  </div>
+
+  <div class="flex justify-center mt-8 gap-3">
+    <button class="w-8 h-8 border border-gray-300 rounded-full flex items-center justify-center hover:bg-black hover:text-white transition text-sm">&larr;</button>
+    <button class="w-8 h-8 bg-black text-white rounded-full flex items-center justify-center text-sm">&rarr;</button>
+  </div>
+</section>
+
+<!-- THE KLOTHINK EXPERIENCE -->
+<section class="bg-gray-50 py-16">
+  <div class="max-w-7xl mx-auto px-6 xl:px-8">
+    <p class="text-xs font-semibold tracking-widest text-gray-400 mb-2">ABOUT US</p>
+    <h2 class="font-heading font-black text-4xl xl:text-5xl uppercase mb-4">The Klothink Experience.</h2>
+    <p class="text-gray-500 text-sm max-w-2xl mb-12">At Klothink, we breathe life into fashion, blending creativity with commitment. Our journey is fueled by a dedication to delivering unparalleled style and quality. Join us in redefining fashion and embracing a community where every purchase tells a story.</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 card-hover">
+        <div class="w-10 h-10 bg-yellow-brand rounded-full flex items-center justify-center mb-4 text-lg">✂️</div>
+        <h4 class="font-heading font-bold text-xl mb-2">Passionate Craftsmanship</h4>
+        <p class="text-gray-500 text-sm">Every garment at Klothink is crafted with passion, reflecting our commitment to quality and innovation.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 card-hover">
+        <div class="w-10 h-10 bg-yellow-brand rounded-full flex items-center justify-center mb-4 text-lg">👗</div>
+        <h4 class="font-heading font-bold text-xl mb-2">Fashion Forward</h4>
+        <p class="text-gray-500 text-sm">We're trendsetters, curating styles that empower and inspire confidence.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 card-hover">
+        <div class="w-10 h-10 bg-yellow-brand rounded-full flex items-center justify-center mb-4 text-lg">⭐</div>
+        <h4 class="font-heading font-bold text-xl mb-2">Customer-Centric Approach</h4>
+        <p class="text-gray-500 text-sm">At Klothink, our customers are at the heart of everything we do. Your satisfaction is our measure of success.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 card-hover">
+        <div class="w-10 h-10 bg-yellow-brand rounded-full flex items-center justify-center mb-4 text-lg">🌍</div>
+        <h4 class="font-heading font-bold text-xl mb-2">Global Inspiration</h4>
+        <p class="text-gray-500 text-sm">Influenced by global trends, we bring you a diverse and dynamic collection.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 card-hover">
+        <div class="w-10 h-10 bg-yellow-brand rounded-full flex items-center justify-center mb-4 text-lg">💛</div>
+        <h4 class="font-heading font-bold text-xl mb-2">Empowering Your Style</h4>
+        <p class="text-gray-500 text-sm">Beyond clothing, Klothink is a lifestyle. Join us on a journey of self-expression.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 card-hover">
+        <div class="w-10 h-10 bg-yellow-brand rounded-full flex items-center justify-center mb-4 text-lg">♻️</div>
+        <h4 class="font-heading font-bold text-xl mb-2">Sustainable Practices</h4>
+        <p class="text-gray-500 text-sm">Klothink is committed to consistently integrating eco-friendly practices into our production process.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMERS LOVE -->
+<section class="max-w-7xl mx-auto px-6 xl:px-8 py-16">
+  <div class="flex items-end justify-between mb-4">
+    <div>
+      <p class="text-xs font-semibold tracking-widest text-gray-400">TESTIMONIALS</p>
+      <h2 class="font-heading font-black text-4xl xl:text-5xl uppercase">Customers Love.</h2>
+    </div>
+    <a href="about.html" class="bg-black text-white text-xs font-semibold px-5 py-2.5 rounded-full hover:bg-gray-800 transition hidden sm:flex">View All Testimonials</a>
+  </div>
+  <p class="text-gray-500 text-sm max-w-xl mb-10">At Klothink, our customers are the heartbeat of our brand. Explore the heartfelt testimonials shared by those who have experienced the magic of Klothink fashion.</p>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="border border-gray-200 rounded-2xl p-6 card-hover">
+      <div class="flex items-center gap-3 mb-4">
+        <img src="https://i.pravatar.cc/40?img=5" class="w-10 h-10 rounded-full object-cover"/>
+        <div><p class="font-semibold text-sm">Sarah Thompson</p><div class="flex text-yellow-brand text-xs mt-0.5">★★★★★</div></div>
+        <span class="ml-auto text-yellow-brand text-4xl font-heading font-black leading-none">"</span>
+      </div>
+      <p class="text-gray-500 text-sm">Klothink exceeded my expectations. The gown's quality and design made me feel like a queen. Fast shipping too!</p>
+    </div>
+    <div class="border border-gray-200 rounded-2xl p-6 card-hover">
+      <div class="flex items-center gap-3 mb-4">
+        <img src="https://i.pravatar.cc/40?img=12" class="w-10 h-10 rounded-full object-cover"/>
+        <div><p class="font-semibold text-sm">Rajesh Patel</p><div class="flex text-yellow-brand text-xs mt-0.5">★★★★★</div></div>
+        <span class="ml-auto text-yellow-brand text-4xl font-heading font-black leading-none">"</span>
+      </div>
+      <p class="text-gray-500 text-sm">Absolutely love the style and warmth of the jacket. A perfect blend of fashion and functionality!</p>
+    </div>
+    <div class="border border-gray-200 rounded-2xl p-6 card-hover">
+      <div class="flex items-center gap-3 mb-4">
+        <img src="https://i.pravatar.cc/40?img=9" class="w-10 h-10 rounded-full object-cover"/>
+        <div><p class="font-semibold text-sm">Emily Walker</p><div class="flex text-yellow-brand text-xs mt-0.5">★★★★★</div></div>
+        <span class="ml-auto text-yellow-brand text-4xl font-heading font-black leading-none">"</span>
+      </div>
+      <p class="text-gray-500 text-sm">Adorable and comfortable! My daughter loves her new outfit. Thank you, Klothink, for dressing our little fashionista.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-gray-50 py-16">
+  <div class="max-w-7xl mx-auto px-6 xl:px-8">
+    <p class="text-xs font-semibold tracking-widest text-gray-400 mb-2">FAQ</p>
+    <h2 class="font-heading font-black text-4xl xl:text-5xl uppercase mb-4">Questions? We Have Answers.</h2>
+    <p class="text-gray-500 text-sm max-w-xl mb-8">Ease into the world of Klothink with clarity. Our FAQs cover a spectrum of topics, assuring you have the information you need for a seamless shopping experience.</p>
+    <div class="flex gap-4 mb-8 border-b border-gray-200 pb-4">
+      <button class="text-xs font-bold text-black border-b-2 border-black pb-4 -mb-4">ALL</button>
+      <button class="text-xs font-semibold text-gray-400">ORDERING</button>
+      <button class="text-xs font-semibold text-gray-400">SHIPPING</button>
+      <button class="text-xs font-semibold text-gray-400">RETURNS</button>
+      <button class="text-xs font-semibold text-gray-400">CUSTOMER SUPPORT</button>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-3" id="faqGrid">
+      <!-- Col 1 -->
+      <div class="space-y-3">
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">Can I modify my order after placing it?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">Yes, you can modify your order within 1 hour of placing it by contacting our support team. After that window, the order may have already been processed.</div>
+        </div>
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">How do I initiate a return?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">Visit your account's order history, select the item, and click "Initiate Return." Our team will arrange a pickup within 2 business days.</div>
+        </div>
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">How can I unsubscribe from the newsletter?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">Click "Unsubscribe" at the bottom of any newsletter email, or manage your preferences from your account settings.</div>
+        </div>
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">Do you offer exchanges for products?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">Yes, exchanges are available within 30 days of purchase on unused items in original packaging.</div>
+        </div>
+      </div>
+      <!-- Col 2 -->
+      <div class="space-y-3">
+        <div class="faq-item bg-white rounded-xl border-2 border-black">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">How can I place an order on Klothink?<span class="faq-icon text-xl font-light ml-2 rotate-45">+</span></button>
+          <div class="faq-content px-4 pb-4 text-sm text-gray-500">Ordering is easy! Simply browse our website, add items to your cart, and proceed to checkout. Follow the prompts to enter your details and complete your purchase.</div>
+        </div>
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">What payment methods do you accept?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">We accept Visa, Mastercard, PayPal, Apple Pay, and bank transfers. All transactions are secured with SSL encryption.</div>
+        </div>
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">How can I track my order?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">Once shipped, you'll receive an email with a tracking link. You can also check your order status from your account page.</div>
+        </div>
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">What is your shipping policy?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">We offer free standard shipping on orders over $50. Express delivery (1–2 business days) is available at checkout for a fee.</div>
+        </div>
+      </div>
+      <!-- Col 3 -->
+      <div class="space-y-3">
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">Are there any additional fees for returns?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">No, returns are completely free. We provide a prepaid shipping label for all eligible returns.</div>
+        </div>
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">How do I create an account on Klothink?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">Click "Sign Up" on the top right of our homepage, fill in your details and verify your email address to get started.</div>
+        </div>
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">Can I change my account information?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">Yes, log in to your account and navigate to "Profile Settings" to update your name, email, password, or shipping address.</div>
+        </div>
+        <div class="faq-item bg-white rounded-xl">
+          <button class="faq-toggle w-full flex justify-between items-center p-4 text-sm font-semibold text-left" onclick="toggleFaq(this)">Are my personal details secure on Klothink?<span class="faq-icon text-xl font-light ml-2">+</span></button>
+          <div class="faq-content hidden px-4 pb-4 text-sm text-gray-500">Absolutely. We use industry-standard SSL encryption and never share your data with third parties without your consent.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEAMLESS EXPERIENCE -->
+<section class="max-w-7xl mx-auto px-6 xl:px-8 py-16">
+  <p class="text-xs font-semibold tracking-widest text-gray-400 mb-2">HOW IT WORKS?</p>
+  <h2 class="font-heading font-black text-4xl xl:text-5xl uppercase mb-4">Seamless Experience.</h2>
+  <p class="text-gray-500 text-sm max-w-xl mb-14">At Klothink, we've designed a straightforward shopping experience to make fashion accessible. Explore the journey from discovering the latest trends to receiving your handpicked styles with ease.</p>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+    <div>
+      <p class="font-heading font-black text-6xl text-gray-200 mb-3">01</p>
+      <h4 class="font-heading font-bold text-xl mb-2">Discover Trends</h4>
+      <p class="text-gray-500 text-sm">Explore our curated collection of over 1000 styles.</p>
+    </div>
+    <div>
+      <p class="font-heading font-black text-6xl text-gray-200 mb-3">02</p>
+      <h4 class="font-heading font-bold text-xl mb-2">Secure Checkout</h4>
+      <p class="text-gray-500 text-sm">Add your items to the cart and proceed to our secure checkout.</p>
+    </div>
+    <div>
+      <p class="font-heading font-black text-6xl text-gray-200 mb-3">03</p>
+      <h4 class="font-heading font-bold text-xl mb-2">Swift Dispatch</h4>
+      <p class="text-gray-500 text-sm">Experience 95% same-day dispatch on orders.</p>
+    </div>
+    <div>
+      <p class="font-heading font-black text-6xl text-gray-200 mb-3">04</p>
+      <h4 class="font-heading font-bold text-xl mb-2">Unbox Happiness</h4>
+      <p class="text-gray-500 text-sm">Receive your carefully packaged Klothink order.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-white py-14">
+  <div class="max-w-7xl mx-auto px-6 xl:px-8">
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-12">
+      <div class="col-span-2 md:col-span-1">
+        <div class="flex items-center gap-1 mb-4">
+          <span class="w-9 h-9 bg-yellow-brand flex items-center justify-center font-heading font-black text-2xl text-black">K</span>
+        </div>
+        <div class="flex gap-2 mt-4">
+          <input type="email" placeholder="Enter your Email" class="bg-white/10 text-sm text-white placeholder-white/50 border border-white/20 rounded-full px-4 py-2 w-full focus:outline-none focus:border-yellow-brand"/>
+          <button class="bg-yellow-brand text-black font-bold text-xs px-4 py-2 rounded-full hover:bg-yellow-dark transition whitespace-nowrap">Subscribe</button>
+        </div>
+      </div>
+      <div>
+        <p class="font-semibold text-sm mb-4">Home</p>
+        <ul class="space-y-2 text-gray-400 text-sm">
+          <li><a href="#" class="hover:text-white transition">Features</a></li>
+          <li><a href="#" class="hover:text-white transition">Popular Products</a></li>
+          <li><a href="about.html" class="hover:text-white transition">Testimonials</a></li>
+          <li><a href="contact.html" class="hover:text-white transition">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-sm mb-4">Menswear</p>
+        <ul class="space-y-2 text-gray-400 text-sm">
+          <li><a href="products.html" class="hover:text-white transition">Casual</a></li>
+          <li><a href="products.html" class="hover:text-white transition">Formal</a></li>
+          <li><a href="products.html" class="hover:text-white transition">Party</a></li>
+          <li><a href="products.html" class="hover:text-white transition">Business</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-sm mb-4">Womenswear</p>
+        <ul class="space-y-2 text-gray-400 text-sm">
+          <li><a href="products.html" class="hover:text-white transition">Casual</a></li>
+          <li><a href="products.html" class="hover:text-white transition">Formal</a></li>
+          <li><a href="products.html" class="hover:text-white transition">Party</a></li>
+          <li><a href="products.html" class="hover:text-white transition">Business</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-sm mb-4">Kidswear</p>
+        <ul class="space-y-2 text-gray-400 text-sm">
+          <li><a href="products.html" class="hover:text-white transition">Casual</a></li>
+          <li><a href="products.html" class="hover:text-white transition">Formal</a></li>
+          <li><a href="products.html" class="hover:text-white transition">Party</a></li>
+          <li><a href="products.html" class="hover:text-white transition">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex gap-4 text-xs text-gray-500">
+        <a href="#" class="hover:text-white transition">Terms &amp; Conditions</a>
+        <a href="#" class="hover:text-white transition">Privacy Policy</a>
+      </div>
+      <div class="flex gap-3">
+        <a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-yellow-brand transition text-sm">f</a>
+        <a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-yellow-brand transition text-sm">t</a>
+        <a href="#" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center hover:bg-yellow-brand transition text-sm">in</a>
+      </div>
+      <p class="text-xs text-gray-500">© 2024 Klothink. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const content = item.querySelector('.faq-content');
+  const icon = btn.querySelector('.faq-icon');
+  const isOpen = !content.classList.contains('hidden');
+  document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+  document.querySelectorAll('.faq-icon').forEach(i => i.style.transform = 'rotate(0deg)');
+  if (!isOpen) {
+    content.classList.remove('hidden');
+    icon.style.transform = 'rotate(45deg)';
+  }
+}
+// Tab switching
+document.querySelectorAll('.tab-active, .tab-inactive').forEach(btn => {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('.tab-active, .tab-inactive').forEach(b => {
+      b.className = b.className.replace('tab-active','tab-inactive');
+    });
+    this.className = this.className.replace('tab-inactive','tab-active');
+  });
+});
+</script>
+</body>
+</html>
